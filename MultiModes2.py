@@ -372,37 +372,37 @@ def multimodes(args, dash = 100*'-'):
             for line in file:
                 line.replace("\n", "")
                 if line.startswith("sim_fit_n"):
-                    sim_fit_n = int(line.split(' ')[1])
+                    sim_fit_n = int(line.split()[1])
                 if line.startswith("osratio"):
-                    osratio = float(line.split(' ')[1])
+                    osratio = float(line.split()[1])
                 if line.startswith("max_freq"):
-                    max_freq = float(line.split(' ')[1])
+                    max_freq = float(line.split()[1])
                 if line.startswith("max_fap"):
-                    max_fap = float(line.split(' ')[1])
+                    max_fap = float(line.split()[1])
                 if line.startswith("min_snr"):
-                    min_snr = float(line.split(' ')[1])
+                    min_snr = float(line.split()[1])
                 if line.startswith("stop"):
-                    stop = str(line.split(' ')[1])
+                    stop = str(line.split()[1])
                 if line.startswith("timecol"):
-                    timecol = int(line.split(' ')[1])
+                    timecol = int(line.split()[1])
                 if line.startswith("fluxcol"):
-                    fluxcol = int(line.split(' ')[1])
+                    fluxcol = int(line.split()[1])
                 if line.startswith("save_data_res"):
-                    save_data_res = int(line.split(' ')[1])
+                    save_data_res = int(line.split()[1])
                 if line.startswith("save_plot_resps"):
-                    save_plot_resps = int(line.split(' ')[1])
+                    save_plot_resps = int(line.split()[1])
                 if line.startswith("header_lines"):
-                    header_lines = int(line.split(' ')[1])
+                    header_lines = int(line.split()[1])
                 if line.startswith("max_iter"):
-                    max_iter = int(line.split(' ')[1])
+                    max_iter = int(line.split()[1])
                     if max_iter==0:
                         max_iter = 1e6
                 if line.startswith("save_freq_list"):
-                    save_freq_list = int(line.split(' ')[1])
+                    save_freq_list = int(line.split()[1])
                 if line.startswith("clean_close"):
-                    clean_close = int(line.split(' ')[1])
+                    clean_close = int(line.split()[1])
                 if line.startswith("noise_method"):
-                    noise_method = line.split(' ')[1]
+                    noise_method = line.split()[1]
     else:
         print('No param file. Default values will be used:')
 
