@@ -370,7 +370,7 @@ def multimodes(args, dash = 100*'-'):
     if os.path.isfile(paramname):
         with open(paramname, 'r') as file:
             for line in file:
-                line.replace("\n", "")
+                line = line.replace("\n", "")
                 if line.startswith("sim_fit_n"):
                     sim_fit_n = int(line.split(' ')[1])
                 if line.startswith("osratio"):
